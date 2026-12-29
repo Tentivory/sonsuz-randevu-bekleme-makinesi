@@ -22,7 +22,8 @@ class SonsuzRandevuMakinesi:
             "Hava çok sıcak, memurlar eridi. Soğumaları bekleniyor.",
             "Bakanlık yeni bir form icat etti. Formu doldurmak için önce randevu almanız lazım.",
             "Yıldızlar hizalanmadı. Randevunuz astrolojik olarak uygun değil.",
-            "Bilgisayar 'bir dakika' diyor. Bir dakika 14 saat sürdü."
+            "Bilgisayar 'bir dakika' diyor. Bir dakika 14 saat sürdü.",
+            "Yeni eklenen bahane: Sistemin kendisi de randevu bekliyor, çünkü kendi randevusunu da erteledi."
         ]
         # Gizli not: bazen sistemin kendisi de randevu bekliyor, çünkü her şey bir üstüne bağlıdır ve üst de altına.
         self.gizli_mesaj = "V1J1bG1hbGlrIGljaW4gYnVyb2tyYXNpIGJpbGVyZWsgYmlyIG5lZGVuIGRlZ2lsIGFua2FrIGJpciBzaXN0ZW1kaXIu"  # base64: something about bureaucracy
